@@ -1,0 +1,324 @@
+{
+  "project": "Koleksiyoncu",
+  "exportedAt": "2026-12-06T19:35:50Z",
+  "collections": {
+    "users": {
+      "31RH9LxaAQd4upzokOldWhqEvUT2": {
+        "createdAt": "2026-12-06T19:05:15Z",
+        "uid": "31RH9LxaAQd4upzokOldWhqEvUT2",
+        "role": "user",
+        "surname": "Yıldız",
+        "name": "Elif",
+        "active": true,
+        "email": "demo06@koleksiyoncu.test",
+        "deactivatedBy": null
+      },
+      "BufwFlxUZzbpMTsjVUodNJfmwUh2": {
+        "uid": "BufwFlxUZzbpMTsjVUodNJfmwUh2",
+        "createdAt": "2026-12-06T19:05:19Z",
+        "role": "user",
+        "surname": "Koç",
+        "name": "Selin",
+        "active": true,
+        "email": "demo10@koleksiyoncu.test",
+        "deactivatedBy": null
+      },
+      "FmzkfSauUbgkpPhJB0Oj13lwix43": {
+        "createdAt": "2026-12-06T19:05:11Z",
+        "uid": "FmzkfSauUbgkpPhJB0Oj13lwix43",
+        "role": "user",
+        "surname": "Yılmaz",
+        "name": "Ahmet",
+        "active": true,
+        "email": "demo01@koleksiyoncu.test",
+        "deactivatedBy": null
+      },
+      "Sa1x6dWik0gAd0spCrVD8jBvkZG3": {
+        "uid": "Sa1x6dWik0gAd0spCrVD8jBvkZG3",
+        "createdAt": "2026-12-06T19:05:13Z",
+        "role": "user",
+        "surname": "Demir",
+        "name": "Mehmet",
+        "active": true,
+        "email": "demo03@koleksiyoncu.test",
+        "deactivatedBy": null
+      },
+      "YfQuOdZikjdijqqvucIqibcfw512": {
+        "uid": "YfQuOdZikjdijqqvucIqibcfw512",
+        "createdAt": "2026-12-06T19:05:17Z",
+        "role": "user",
+        "surname": "Aydın",
+        "name": "Fatma",
+        "active": true,
+        "email": "demo08@koleksiyoncu.test",
+        "deactivatedBy": null
+      },
+      "bv1dTFjP3wUg0nwtJuhYEm8I9Br2": {
+        "createdAt": "2026-12-06T19:05:14Z",
+        "uid": "bv1dTFjP3wUg0nwtJuhYEm8I9Br2",
+        "role": "user",
+        "surname": "Çelik",
+        "name": "Zeynep",
+        "active": true,
+        "email": "demo04@koleksiyoncu.test",
+        "deactivatedBy": null
+      },
+      "dy5TJ105lwh2B9Q0FDfFwGAwg5P2": {
+        "uid": "dy5TJ105lwh2B9Q0FDfFwGAwg5P2",
+        "createdAt": "2026-12-06T18:58:44Z",
+        "role": "admin",
+        "surname": "Sahin",
+        "name": "Erdem",
+        "active": true,
+        "email": "admin@koleksiyoncu.test",
+        "deactivatedBy": null
+      },
+      "fxshUNOsNAam8Zv5fKEjdYXaKKB3": {
+        "createdAt": "2026-12-06T19:05:16Z",
+        "uid": "fxshUNOsNAam8Zv5fKEjdYXaKKB3",
+        "role": "user",
+        "surname": "Öztürk",
+        "name": "Ali",
+        "active": true,
+        "email": "demo07@koleksiyoncu.test",
+        "deactivatedBy": null
+      },
+      "xFqvGgjGhUWpDXIQYITMamOyBq53": {
+        "uid": "xFqvGgjGhUWpDXIQYITMamOyBq53",
+        "createdAt": "2026-12-06T19:05:15Z",
+        "role": "user",
+        "surname": "Şahin",
+        "name": "Mustafa",
+        "active": true,
+        "email": "demo05@koleksiyoncu.test",
+        "deactivatedBy": null
+      },
+      "xGASGEA4TQRTnXVoqgjefnuUlb32": {
+        "uid": "xGASGEA4TQRTnXVoqgjefnuUlb32",
+        "createdAt": "2026-12-06T19:05:12Z",
+        "role": "user",
+        "surname": "Kaya",
+        "name": "Ayşe",
+        "active": true,
+        "email": "demo02@koleksiyoncu.test",
+        "deactivatedBy": null
+      },
+      "z3jcXfMne4MBbfa7XP6jpC3uubq1": {
+        "createdAt": "2026-12-06T19:05:18Z",
+        "uid": "z3jcXfMne4MBbfa7XP6jpC3uubq1",
+        "role": "user",
+        "surname": "Arslan",
+        "name": "Emre",
+        "active": true,
+        "email": "demo09@koleksiyoncu.test",
+        "deactivatedBy": null
+      }
+    },
+    "products": {
+      "ornek_01": {
+        "country": "Osmanlı İmparatorluğu",
+        "imageBase64": "",
+        "createdAt": "2026-12-06T19:08:52Z",
+        "condition": "Temiz (VF)",
+        "year": 1844,
+        "price": 1850,
+        "name": "Osmanlı 20 Kuruş Gümüş Sikke",
+        "description": "Sultan Abdülmecid dönemine ait, tuğralı gümüş 20 kuruş. Kenar tırtılları belirgin.",
+        "onSale": true,
+        "category": "Madeni Para",
+        "stock": 3
+      },
+      "ornek_02": {
+        "country": "Türkiye",
+        "createdAt": "2026-12-06T19:08:52Z",
+        "imageBase64": "",
+        "condition": "Çok Temiz (XF)",
+        "year": 1938,
+        "price": 2400,
+        "name": "Atatürk Portreli 1 Lira Gümüş",
+        "onSale": true,
+        "description": "Türkiye Cumhuriyeti dönemi, ön yüzünde Atatürk portresi bulunan gümüş 1 lira.",
+        "stock": 2,
+        "category": "Madeni Para"
+      },
+      "ornek_03": {
+        "createdAt": "2026-12-06T19:08:52Z",
+        "country": "Türkiye",
+        "imageBase64": "",
+        "condition": "İyi (F)",
+        "year": 1949,
+        "price": 120,
+        "name": "Türkiye 10 Kuruş",
+        "description": "Cumhuriyet dönemi bozuk para. Başlangıç seviyesi koleksiyonlar için ideal.",
+        "onSale": true,
+        "category": "Madeni Para",
+        "stock": 8
+      },
+      "ornek_04": {
+        "createdAt": "2026-12-06T19:08:52Z",
+        "imageBase64": "",
+        "country": "Türkiye",
+        "condition": "Temiz (VF)",
+        "year": 1942,
+        "price": 950,
+        "name": "2. Emisyon 1 Lira Banknot",
+        "description": "İsmet İnönü portreli 2. emisyon 1 Türk lirası. Hafif katlanma izi var.",
+        "onSale": true,
+        "category": "Kağıt Para",
+        "stock": 2
+      },
+      "ornek_05": {
+        "createdAt": "2026-12-06T19:08:52Z",
+        "country": "Türkiye",
+        "imageBase64": "",
+        "condition": "Çil (UNC)",
+        "year": 1970,
+        "price": 180,
+        "name": "7. Emisyon 5 Lira Banknot",
+        "description": "Hiç dolaşıma girmemiş, çil durumda 5 Türk lirası.",
+        "onSale": true,
+        "category": "Kağıt Para",
+        "stock": 6
+      },
+      "ornek_06": {
+        "createdAt": "2026-12-06T19:08:52Z",
+        "country": "Almanya",
+        "imageBase64": "",
+        "condition": "Temiz (VF)",
+        "year": 1923,
+        "price": 220,
+        "name": "1 Milyon Mark (Hiperenflasyon)",
+        "description": "1923 Alman hiperenflasyonu döneminden 1 milyon marklık banknot. Tarihi bir belge.",
+        "onSale": true,
+        "category": "Kağıt Para",
+        "stock": 5
+      },
+      "ornek_07": {
+        "imageBase64": "",
+        "country": "Amerika Birleşik Devletleri",
+        "createdAt": "2026-12-06T19:08:52Z",
+        "condition": "Temiz (VF)",
+        "year": 1921,
+        "price": 2750,
+        "name": "Morgan Dolar Gümüş",
+        "onSale": true,
+        "description": "ABD'nin ünlü gümüş Morgan doları. %90 gümüş, 26,73 gram.",
+        "stock": 4,
+        "category": "Madeni Para"
+      },
+      "ornek_08": {
+        "createdAt": "2026-12-06T19:08:52Z",
+        "imageBase64": "",
+        "country": "Birleşik Krallık",
+        "condition": "İyi (F)",
+        "year": 1840,
+        "price": 18500,
+        "name": "Penny Black Pul",
+        "description": "Dünyanın ilk yapışkanlı posta pulu. Kraliçe Victoria profili, damgalı.",
+        "onSale": true,
+        "category": "Pul",
+        "stock": 1
+      },
+      "ornek_09": {
+        "country": "Türkiye",
+        "imageBase64": "",
+        "createdAt": "2026-12-06T19:08:52Z",
+        "condition": "Çil (UNC)",
+        "year": 1939,
+        "price": 650,
+        "name": "Atatürk Yas Pulları Serisi",
+        "onSale": true,
+        "description": "Atatürk'ün vefatı anısına basılan yas pulları serisi, damgasız.",
+        "stock": 3,
+        "category": "Pul"
+      },
+      "ornek_10": {
+        "imageBase64": "",
+        "createdAt": "2026-12-06T19:08:52Z",
+        "country": "Osmanlı İmparatorluğu",
+        "condition": "İyi (F)",
+        "year": 1863,
+        "price": 3200,
+        "name": "Osmanlı Tuğralı Pul",
+        "onSale": true,
+        "description": "Osmanlı Devleti'nin ilk posta pulları olan tuğralı pullardan bir örnek.",
+        "stock": 1,
+        "category": "Pul"
+      },
+      "ornek_11": {
+        "imageBase64": "",
+        "createdAt": "2026-12-06T19:08:52Z",
+        "country": "Fransa",
+        "condition": "Çok Temiz (XF)",
+        "year": 1962,
+        "price": 900,
+        "name": "Fransa 5 Frank Gümüş (Semeuse)",
+        "onSale": true,
+        "description": "Tohum eken kadın (Semeuse) figürlü gümüş 5 frank.",
+        "stock": 5,
+        "category": "Madeni Para"
+      },
+      "ornek_12": {
+        "imageBase64": "",
+        "country": "Japonya",
+        "createdAt": "2026-12-06T19:08:52Z",
+        "condition": "Temiz (VF)",
+        "year": 1963,
+        "price": 300,
+        "name": "Japonya 1000 Yen Banknot",
+        "onSale": true,
+        "description": "Itō Hirobumi portreli eski seri 1000 yen.",
+        "stock": 4,
+        "category": "Kağıt Para"
+      },
+      "ornek_13": {
+        "country": "İtalya",
+        "imageBase64": "",
+        "createdAt": "2026-12-06T19:08:52Z",
+        "condition": "Çok Temiz (XF)",
+        "year": 1961,
+        "price": 750,
+        "name": "İtalya 500 Lira Gümüş (Karavel)",
+        "onSale": true,
+        "description": "Kolomb'un gemilerini tasvir eden gümüş 500 lira.",
+        "category": "Madeni Para",
+        "stock": 3
+      },
+      "ornek_14": {
+        "createdAt": "2026-12-06T19:08:52Z",
+        "country": "Rusya",
+        "imageBase64": "",
+        "condition": "İyi (F)",
+        "year": 1898,
+        "price": 2200,
+        "name": "Çarlık Rusyası 1 Ruble Gümüş",
+        "description": "II. Nikolay portreli gümüş ruble. Stokta yok (stok kontrolü örneği).",
+        "onSale": false,
+        "category": "Madeni Para",
+        "stock": 0
+      }
+    },
+    "orders": {
+      "nHVn8OxTa926AfW08lDR": {
+        "createdAt": "2026-12-06T19:24:58Z",
+        "total": 240,
+        "address": "Deneme Mah. Test Sok. No:1 Kocaeli",
+        "phone": "05550000000",
+        "userEmail": "demo01@koleksiyoncu.test",
+        "userName": "Ahmet Yılmaz",
+        "userId": "FmzkfSauUbgkpPhJB0Oj13lwix43",
+        "items": [
+          {
+            "quantity": 2,
+            "productId": "ornek_03",
+            "price": 120,
+            "name": "Türkiye 10 Kuruş"
+          }
+        ],
+        "status": "Onaylandı",
+        "updatedAt": "2026-12-06T19:27:12Z"
+      }
+    },
+    "carts": {}
+  }
+}

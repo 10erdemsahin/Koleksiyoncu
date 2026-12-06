@@ -1,0 +1,88 @@
+rules_version = '2';
+
+// Koleksiyoncu — Cloud Firestore güvenlik kuralları
+// Firebase Console > Firestore Database > Rules sekmesine yapıştırıp "Publish" deyin.
+// Rol tabanlı erişim kontrolü burada sunucu tarafında da uygulanır:
+// arayüzü atlatmaya çalışan biri bile yetkisi olmayan işlemi yapamaz.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+    function myDoc() {
+      return /databases/$(database)/documents/users/$(request.auth.uid);
+    }
+    function isActiveUser() {
+      return signedIn() && exists(myDoc()) && get(myDoc()).data.active == true;
+    }
+    function isAdmin() {
+      return isActiveUser() && get(myDoc()).data.role == 'admin';
+    }
+    function changedKeys() {
+      return request.resource.data.diff(resource.data).affectedKeys();
+    }
+
+    // ---------------- Kullanıcılar ----------------
+    match /users/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+
+      // Kayıt: herkes sadece kendi belgesini, "user" rolüyle ve aktif olarak oluşturabilir.
+      allow create: if isAdmin()
+        || (signedIn() && request.auth.uid == uid
+            && request.resource.data.role == 'user'
+            && request.resource.data.active == true);
+
+      allow update: if isAdmin()
+        || (signedIn() && request.auth.uid == uid && (
+              // Ad, soyad ve e-posta güncelleme
+              changedKeys().hasOnly(['name', 'surname', 'email'])
+              // Üyeliği kendi isteğiyle pasifleştirme
+              || (changedKeys().hasOnly(['active', 'deactivatedBy'])
+                  && resource.data.active == true
+                  && request.resource.data.active == false
+                  && request.resource.data.deactivatedBy == 'self')
+              // Kendi pasifleştirdiği hesabı yeniden etkinleştirme (admin dondurduysa yapamaz)
+              || (changedKeys().hasOnly(['active', 'deactivatedBy'])
+                  && resource.data.deactivatedBy == 'self'
+                  && request.resource.data.active == true
+                  && request.resource.data.deactivatedBy == null)
+           ));
+
+      allow delete: if isAdmin();
+    }
+
+    // ---------------- Ürünler ----------------
+    match /products/{productId} {
+      allow read: if signedIn();
+      allow create, delete: if isAdmin();
+
+      // Admin her alanı güncelleyebilir. Kullanıcı ise sadece sipariş verirken
+      // stoğu AZALTABİLİR ve stok biterse ürünü satıştan kaldırabilir.
+      allow update: if isAdmin()
+        || (isActiveUser()
+            && changedKeys().hasOnly(['stock', 'onSale'])
+            && request.resource.data.stock < resource.data.stock
+            && request.resource.data.stock >= 0
+            && (request.resource.data.onSale == resource.data.onSale
+                || request.resource.data.onSale == false));
+    }
+
+    // ---------------- Sepetler ----------------
+    match /carts/{uid}/items/{productId} {
+      allow read, write: if isActiveUser() && request.auth.uid == uid;
+      allow read, delete: if isAdmin();
+    }
+
+    // ---------------- Siparişler ----------------
+    match /orders/{orderId} {
+      allow read: if isAdmin() || (signedIn() && resource.data.userId == request.auth.uid);
+      allow create: if isActiveUser()
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.status == 'Onay Bekliyor';
+      // Onaylama / reddetme sadece admin
+      allow update: if isAdmin();
+      allow delete: if false;
+    }
+  }
+}

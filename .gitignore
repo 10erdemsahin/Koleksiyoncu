@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Firebase yapılandırması: herkes kendi dosyasını ekler (bkz. README)
+google-services.json
+# Kişisel veri içeren ham yedekler; paylaşılan kopya *_paylasim.json
+/veritabani_yedegi/*
+!/veritabani_yedegi/*_paylasim.json
+/.kotlin
+~$*
